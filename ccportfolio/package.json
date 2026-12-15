@@ -45,5 +45,11 @@
   ],
   "devDependencies": {
     "dotenv": "^16.0.3"
+  },
+  "overrides": {
+    "terser-webpack-plugin@4.2.3": {
+      "cacache": "20.0.4"
+    }
   }
 }
+
